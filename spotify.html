@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify Homepage</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      font-family: 'Montserrat', 'Arial', sans-serif;
+      color: #fff;
+      background: #000000;  /* fallback */
+      background: -webkit-linear-gradient(to bottom, #434343, #000000);  
+      background: linear-gradient(to bottom, #434343, #000000);
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-top: 40px;
+      margin-bottom: 40px;
+      letter-spacing: 2px;
+      color: #1DB954; /* Spotify green */
+    }
+    .row-title {
+      text-align: left;
+      font-size: 1.6rem;
+      font-weight: 600;
+      margin-left: 60px;
+      margin-bottom: 18px;
+      color: #1DB954; 
+      letter-spacing: 1px;
+    }
+    .album-list {
+      display: flex;
+      flex-wrap: nowrap;
+      justify-content: center;
+      gap: 24px;
+      padding: 0 40px 60px 40px;
+      overflow-x: auto;
+    }
+    .album-card {
+      background: rgba(20, 20, 20, 0.9);
+      border-radius: 14px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.45);
+      padding: 16px 10px 12px 10px;
+      width: 140px;
+      text-align: center;
+      transition: transform 0.2s, box-shadow 0.2s;
+      flex: 0 0 auto;
+    }
+    .album-card:hover {
+      transform: translateY(-6px) scale(1.04);
+      box-shadow: 0 8px 32px rgba(29,185,84,0.4);
+      background: rgba(35, 35, 35, 0.95);
+    }
+    .album-card img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 8px rgba(29,185,84,0.15);
+      border: 2px solid #1DB954;
+      transition: border-color 0.2s;
+    }
+    .album-card:hover img {
+      border-color: #fff;
+    }
+    .album-card h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 0 0 4px 0;
+      color: #1DB954;
+    }
+    .album-card h5 {
+      font-size: 0.85rem;
+      font-weight: 400;
+      margin: 0;
+      color: #bbb;
+    }
+    a {
+      text-decoration: none;
+    }
+    @media (max-width: 700px) {
+      .row-title {
+        margin-left: 18px;
+        font-size: 1.2rem;
+      }
+      .album-list {
+        flex-wrap: wrap;
+        gap: 18px;
+        padding: 0 10px 40px 10px;
+      }
+      .album-card {
+        width: 90vw;
+        max-width: 220px;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- Heading -->
+  <h1>This is a Homepage for Spotify</h1>
+
+  <!-- AR Rahman -->
+  <div class="row-title">Best of AR Rahman</div>
+  <div class="album-list">
+    <div class="album-card">
+      <a href="https://open.spotify.com/album/6BJPcgCN37gDKtPh7gmJ3p?si=R4uKp6U1ShCJPFqxmmgnEA">
+        <img src="https://i.scdn.co/image/ab67616d00001e02fb2bce3c5716f9bd1f0aaad7" alt="Saathiya">
+      </a>
+      <h3>Saathiya</h3>
+      <h5>2002</h5>
+    </div>
+    <div class="album-card">
+      <a href="https://open.spotify.com/album/3RZxrS2dDZlbsYtMRM89v8?si=UVmMcIMzS-iGrW0DkDovrw"> 
+        <img src="https://i.scdn.co/image/ab67616d00001e0254e544672baa16145d67612b" alt="Rockstar">
+      </a>
+      <h3>Rockstar</h3>
+      <h5>2011</h5>
+    </div>
+    <div class="album-card">
+      <a href="https://open.spotify.com/album/2lORIs7BAIYVH7xxcXsUn7?si=dcqKDExBR0WzQRZDHWlgDw"> 
+        <img src="https://i.scdn.co/image/ab67616d00001e020a6413faed4599fdcbf15c37" alt="Roja">
+      </a>
+      <h3>Roja</h3>
+      <h5>1994</h5>
+    </div>
+    <div class="album-card">
+      <a href="https://open.spotify.com/album/7J5iE51Mk97Mf0BjjwYXUZ?si=wUTHJ4P4QdK7WbbJNpmGkQ"> 
+        <img src="https://i.scdn.co/image/ab67616d00001e02abf91851997179d195afab5f" alt="Jaane Tu.. Ya Jaane Na">
+      </a>
+      <h3>Jaane Tu.. Ya Jaane Na</h3>
+      <h5>2008</h5>
+    </div>
+    <div class="album-card">
+      <a href="https://open.spotify.com/album/24C47633GRlozws7WBth7t?si=vNWiPqozQ2-7lvgCzvY5ug"> 
+        <img src="https://i.scdn.co/image/ab67616d00001e02a00249b8bf77312ec156dd4b" alt="Raanjhanaa">
+      </a>
+      <h3>Raanjhanaa</h3>
+      <h5>2013</h5>
+    </div>
+  </div>
+
+  <!-- Pink Floyd -->
+  <div class="row-title">Best of Pink Floyd</div>
+  <div class="album-list" id="pink-floyd-list">
+    <div class="album-card">
+      <a href="https://open.spotify.com/album/2WT1pbYjLJciAR26yMebkH">
+        <img src="https://i.scdn.co/image/ab67616d00001e02d1bbd480f92f6ee2a7dcd2e2" alt="The Dark Side of the Moon">
+      </a>
+      <h3>The Dark Side of the Moon</h3>
+      <h5>1973</h5>
+    </div>
+    <div class="album-card">
+      <a href="https://open.spotify.com/album/5Dbax7G8SWrP9xyzkOvy2F">
+        <img src="https://i.scdn.co/image/ab67616d00001e02f4957d55d26e56b69eb989f5" alt="The Wall">
+      </a>
+      <h3>The Wall</h3>
+      <h5>1979</h5>
+    </div>
+    <div class="album-card">
+      <a href="https://open.spotify.com/album/0bCAjiUamIFqKJsekOYuRw">
+        <img src="https://i.scdn.co/image/ab67616d00001e028f4821c0f84eaa3a83b6c2c8" alt="Wish You Were Here">
+      </a>
+      <h3>Wish You Were Here</h3>
+      <h5>1975</h5>
+    </div>
+    <div class="album-card">
+      <a href="https://open.spotify.com/album/3b4E89rxzZQ9zkhgKpj8N4">
+        <img src="https://i.scdn.co/image/ab67616d00001e02275c8893b7c501ebaa94d8d1" alt="Animals">
+      </a>
+      <h3>Animals</h3>
+      <h5>1977</h5>
+    </div>
+    <div class="album-card">
+      <a href="https://open.spotify.com/album/468ZwCchVtzEbt9BHmXopb">
+        <img src="https://i.scdn.co/image/ab67616d00001e02a2ff8d085b3b456f63e5f7cb" alt="Meddle">
+      </a>
+      <h3>Meddle</h3>
+      <h5>1971</h5>
+    </div>
+  </div>
+
+</body>
+</html>
